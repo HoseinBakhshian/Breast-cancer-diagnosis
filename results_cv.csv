@@ -1,0 +1,8 @@
+Model,Precision,Recall,F1,F1 std
+SVM (RBF),0.981,0.9576,0.9688,0.0222
+Logistic Regression,0.9863,0.9436,0.9633,0.024
+KNN,0.9755,0.9246,0.9487,0.0255
+Random Forest,0.9463,0.9341,0.9382,0.0146
+Gradient Boosting,0.9569,0.9107,0.9315,0.0366
+Naive Bayes,0.9488,0.8868,0.9143,0.0339
+Decision Tree,0.9294,0.8779,0.8992,0.0382
